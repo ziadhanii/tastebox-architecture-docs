@@ -19,6 +19,6 @@ Documentation and architectural specifications for a supermarket e-commerce back
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/ziadhanii/testesssssss.git
+   git clone https://github.com/ziadhanii/tastebox-architecture-docs.git
    ```
 2. Open any of the Markdown documents above to review the API contracts, entity definitions, or database schema.
